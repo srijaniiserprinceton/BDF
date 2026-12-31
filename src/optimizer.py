@@ -486,6 +486,6 @@ if __name__ == '__main__':
     L2_data = data.init_psp_vdf()
     L3_data = data.init_psp_moms()
 
-    fig, slider = plotter.interactive_bimax(L2_data, L3_data, fit_at_time, tidx=21172)
+    fig, slider = plotter.interactive_bimax(L2_data, L3_data, fit_at_time, tidx=5)
 
     plotter.plt.show(block=True)
